@@ -1,4 +1,4 @@
-html_content = r'''<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="th">
 <head>
   <meta charset="UTF-8" />
@@ -1276,9 +1276,3 @@ JSON: {"type":"expense|income","amount":number|null,"merchant":"string","bank":"
   </script>
 </body>
 </html>
-'''
-
-with open("sliptrack-app.html", "w", encoding="utf-8") as f:
-    f.write(html_content.strip() + "\n")
-
-print("Generated sliptrack-app.html successfully.")
